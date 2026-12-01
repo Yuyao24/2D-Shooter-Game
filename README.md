@@ -2,7 +2,7 @@
 
 A top-down 2D pixel-art shooter made with Python and [pygame-ce](https://pyga.me/).
 Fight your way across an island full of monsters, find the flag site, plant the flag and
-defend it until the timer runs out. Between rounds, spend your money on upgrades.
+defend it until the timer runs out. Between rounds, spend your earnt money on upgrades.
 
 ![Gameplay](docs/fight.png)
 
